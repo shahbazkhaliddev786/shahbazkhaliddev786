@@ -1,4 +1,4 @@
-## Hi, I'm Shahbaz 👋
+## Hi, I'm Shahbaz Khalid 👋
 
 **AI engineer and full-stack developer** from Pakistan. I build products end to end: Go, Node.js and Python back ends, React and Next.js front ends, React Native apps, and AI agents on top of them.
 
@@ -26,9 +26,8 @@
 
 | Project | What it is | Built with |
 |---|---|---|
-| **Aljo Store**<br>[frontend](https://github.com/shahbazkhaliddev786/mern-frontend) · [backend](https://github.com/shahbazkhaliddev786/mern-backend) · [live](https://mern-frontend-seven-iota.vercel.app) | Online store with an AI shopping agent built on LangGraph and Claude: product search with Typesense and Voyage AI embeddings, golden-set evals, LangSmith and OpenTelemetry tracing, Stripe payments | React, Redux Toolkit, Node.js, Express, MongoDB |
+| **Aljo Store**<br>[frontend](https://github.com/shahbazkhaliddev786/mern-frontend) · [backend](https://github.com/shahbazkhaliddev786/mern-backend) · [live](https://mern-frontend-seven-iota.vercel.app) | Online store with an AI shopping agent built on LangGraph and Claude: product search with Typesense and Voyage AI embeddings, golden-set evals, LangSmith and OpenTelemetry tracing, Stripe payments | React, Redux Toolkit, Node.js, Express, PostgreSQL |
 | **Aljo Chat**<br>[frontend](https://github.com/shahbazkhaliddev786/aljo_chat_frontend) · [backend](https://github.com/shahbazkhaliddev786/aljo_chat_backend) · [live](https://aljo-chat-frontend.vercel.app/login) | Real-time chat with group video calls over WebRTC, routed through a mediasoup SFU | Next.js, Socket.IO, Express, PostgreSQL, Drizzle, Docker |
-| **Invest AI**<br>[app](https://github.com/shahbazkhaliddev786/invest-ai-frontend) · [api](https://github.com/shahbazkhaliddev786/fyp-backend) | Stock and crypto price prediction with LSTM models, served by an API to a mobile app. My final-year project | PyTorch, FastAPI, PostgreSQL, React Native, Expo |
-| **Next.js Dashboard**<br>[repo](https://github.com/shahbazkhaliddev786/full-stack-nextjs-dashboard) · [live](https://full-stack-nextjs-dashboard-mu.vercel.app) | Full-stack dashboard with sign-in and a Postgres database | Next.js, NextAuth, Prisma, shadcn/ui |
+
 
 More in my [repositories](https://github.com/shahbazkhaliddev786?tab=repositories).
